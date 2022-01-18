@@ -14,7 +14,10 @@ ClientAliveInterval 300
 
 ![putty_idle](https://github.com/sofandr/linux/blob/main/capture_01182022_134324.png)
 
-Несколько других настроек:
+Несколько других настроек:  
+
+
+
 ![putty_idle](https://github.com/sofandr/linux/blob/main/capture_01182022_134351.png)
 
 ![putty_idle](https://github.com/sofandr/linux/blob/main/capture_01182022_134356.png)
