@@ -12,3 +12,7 @@ ClientAliveInterval 300
 руки сами уже будут набирать автоматически пароль, но можно сделать иначе.
 
 
+![putty_idle](https://github.com/sofandr/linux/blob/main/capture_01182022_134324.png)
+
+
+
